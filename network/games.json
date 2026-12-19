@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "mosaic-shift",
+      "name": "Mosaic Shift",
+      "pitch": "A free block puzzle where you slide whole rows to line up clears.",
+      "icon": "https://tackfieldstudio.com/img/ms-icon.png",
+      "play": "https://play.google.com/store/apps/details?id=com.tackfield.mosaicshift",
+      "cluster": "puzzle",
+      "live": true
+    },
+    {
+      "id": "court-collapse",
+      "name": "Court Collapse",
+      "pitch": "Arcade tennis where the court breaks under your shots.",
+      "icon": "https://tackfieldstudio.com/img/cc-icon.png",
+      "play": "https://play.google.com/store/apps/details?id=com.tackfield.courtcollapse",
+      "cluster": "action-social",
+      "live": true
+    }
+  ]
+}

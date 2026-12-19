@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tackfieldstudio.com/sitemap.xml

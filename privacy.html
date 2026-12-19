@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policies · Tackfield Studio</title><meta name="description" content="Privacy policies for Tackfield Studio games: Mosaic Shift and Court Collapse.">
+<link rel="canonical" href="https://tackfieldstudio.com/privacy.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Tackfield Studio"><meta property="og:title" content="Privacy policies · Tackfield Studio"><meta property="og:description" content="Privacy policies for Tackfield Studio games: Mosaic Shift and Court Collapse."><meta property="og:url" content="https://tackfieldstudio.com/privacy.html"><meta property="og:image" content="https://tackfieldstudio.com/img/share-studio.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Privacy policies · Tackfield Studio"><meta name="twitter:description" content="Privacy policies for Tackfield Studio games: Mosaic Shift and Court Collapse."><meta name="twitter:image" content="https://tackfieldstudio.com/img/share-studio.jpg">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="favicon.png" type="image/png"><link rel="icon" href="favicon.ico" sizes="any"><link rel="apple-touch-icon" href="apple-touch-icon.png"></head><body class="doc"><header class="site-head" id="top"><div class="wrap">
+<a class="brand" href="./"><img src="img/logo-mark.png" alt="" width="58" height="38">Tackfield Studio</a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="site-nav" id="nav"><a href="./#games">Games</a><a href="mosaic-shift.html">Mosaic Shift</a><a href="court-collapse.html">Court Collapse</a><a href="./#fair">Our promise</a><a href="support.html">Support</a><a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.tackfield.mosaicshift&amp;utm_source=tackfieldstudio.com&amp;utm_medium=website&amp;utm_campaign=nav" target="_blank" rel="noopener">Play Mosaic Shift</a></nav>
+</div></header><main>
+<h1>Privacy policies</h1>
+<p class="lede">Each Tackfield Studio game has its own privacy policy.</p>
+<div class="card"><ul>
+<li><a href="mosaic-shift-privacy.html">Mosaic Shift privacy policy</a></li>
+<li><a href="court-collapse-privacy.html">Court Collapse privacy policy</a></li>
+<li><a href="cursed-cart-privacy.html">Cursed Cart privacy policy</a></li>
+<li><a href="five-seconds-ago-privacy.html">Five Seconds Ago privacy policy</a></li>
+<li><a href="privacy-choices.html">Your privacy choices</a></li>
+<li><a href="terms.html">Terms of Use</a></li></ul>
+<p>Questions or deletion requests: <a href="mailto:support@tackfieldstudio.com">support@tackfieldstudio.com</a>.</p></div>
+</main><footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div><a href="./" class="foot-logo"><img src="img/logo-full.png" alt="Tackfield Studio" width="190" height="151"></a><p class="foot-tag">Small games, played fair.</p></div>
+<div><h4>Games</h4><a href="mosaic-shift.html">Mosaic Shift</a><a href="court-collapse.html">Court Collapse</a><a href="https://play.google.com/store/apps/details?id=com.tackfield.mosaicshift" target="_blank" rel="noopener">Mosaic Shift on Google Play</a><a href="https://play.google.com/store/apps/details?id=com.tackfield.courtcollapse" target="_blank" rel="noopener">Court Collapse on Google Play</a></div>
+<div><h4>Studio</h4><a href="./#fair">Our promise</a><a href="support.html">Support</a><a href="mailto:support@tackfieldstudio.com">Contact us</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy policies</a><a href="court-collapse-privacy.html">Court Collapse privacy</a><a href="mosaic-shift-privacy.html">Mosaic Shift privacy</a><a href="cursed-cart-privacy.html">Cursed Cart privacy</a><a href="five-seconds-ago-privacy.html">Five Seconds Ago privacy</a><a href="privacy-choices.html">Your privacy choices</a><a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="foot-base"><span>Tackfield Studio is a brand of EICI LLC. &copy; 2026 EICI LLC. Some game artwork was created with the help of AI tools.</span><a href="mailto:support@tackfieldstudio.com">support@tackfieldstudio.com</a></div>
+</div></footer>
+<script>
+(function(){
+var h=document.querySelector('.site-head'),b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+var sc=document.querySelector('.sticky-cta');function s(){h.classList.toggle('solid',scrollY>40);if(sc)sc.classList.toggle('show',scrollY>560)}s();addEventListener('scroll',s,{passive:true});
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+ if(e.target.tagName==='VIDEO'){if(rm)return;if(e.isIntersecting){var p=e.target.play();if(p&&p.catch)p.catch(function(){})}else e.target.pause()}
+ else if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+document.querySelectorAll('video[data-auto]').forEach(function(v){io.observe(v)});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var sl=document.querySelectorAll('.slide'),dt=document.querySelectorAll('.dots button'),i=0,t;
+function go(k){sl[i].classList.remove('on');dt[i].classList.remove('on');i=k;sl[i].classList.add('on');void dt[i].offsetWidth;dt[i].classList.add('on');
+ sl.forEach(function(x,j){x.querySelectorAll('video').forEach(function(v){if(j===i&&!rm){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})});
+ clearTimeout(t);if(!rm)t=setTimeout(function(){go((i+1)%sl.length)},9000)}
+if(sl.length){dt.forEach(function(d,k){d.addEventListener('click',function(){go(k)})});go(0)}
+})();
+</script></body></html>
